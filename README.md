@@ -4,7 +4,7 @@ Live site: **https://schengen.visaphoto1tap.com/**
 
 | Path | Purpose |
 |------|---------|
-| `index.html` | Landing with live iPhone App Store download |
+| `index.html` | Landing with App Store (iPhone) and Google Play (Android) downloads |
 | `privacy.html` | Privacy policy (linked from App Store Connect) |
 | `france-visa-photo/`, `germany-visa-photo/`, `spain-visa-photo/` and the same under `zh-hans/` | Country landing pages (English + Simplified Chinese, hreflang pairs, x-default = English). Each page cites the official page checked on 2026-11-17; re-check before editing facts. |
 | `sitemap.xml` / `robots.txt` | SEO |
