@@ -71,6 +71,7 @@
     // Fixed destinations only: the query parameter selects a campaign, never a URL.
     const campaigns = {
         "home": { ct: "web-eu-en-home-schengen", source: "eu_website" },
+        "yt": { ct: "yt-eu-video-schengen", source: "youtube" },
     };
     const fallback = { ct: "web-eu-get-schengen", source: "eu_website" };
     const p = new URLSearchParams(window.location.search).get("p");
